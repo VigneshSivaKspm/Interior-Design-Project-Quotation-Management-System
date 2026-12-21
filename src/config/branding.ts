@@ -1,0 +1,20 @@
+export const BRANDING = {
+  fullName: 'LEO Interior Design Project & Quotation Management System',
+  shortName: 'LEO Interior Studio',
+  companyName: 'Legendary One',
+  companyWebsite: 'https://www.legendaryone.in/',
+  companyTagline: 'Where Innovation Meets Excellence',
+  productTagline: 'From Design Vision to Perfect Execution.',
+  officialLogoUrl: '/images/legendary-one-logo.png',
+  remoteLogoUrl: 'https://www.legendaryone.in/logo.png',
+  poweredBy: 'Powered by Legendary One',
+  craftedByPrefix: 'Crafted By ',
+  craftedByName: 'Legendary One',
+  defaultCity: 'Coimbatore, Tamil Nadu',
+  defaultPhone: '+91 422 450 0190',
+  defaultEmail: 'studio@leointeriors.demo',
+  defaultGstin: '33AAACL1234F1Z5 (Demo)',
+  defaultAddress: '42 Race Course Road, Coimbatore, Tamil Nadu 641018',
+  demoDisclaimer:
+    'Frontend-only demonstration. All data is stored locally in this browser (IndexedDB). No external backend, email, payment gateway, or certified tax/engineering service is connected.',
+} as const;

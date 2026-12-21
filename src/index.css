@@ -1,0 +1,119 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-primary: #514438;
+  --color-primary-dark: #392e26;
+  --color-secondary: #827566;
+  --color-accent: #b68b55;
+  --color-bg: #f7f5f1;
+  --color-surface: #ffffff;
+  --color-surface-alt: #eee9e2;
+  --color-text: #292522;
+  --color-text-muted: #746d65;
+  --color-border: #e1dad1;
+  --color-success: #3d795b;
+  --color-warning: #b7791f;
+  --color-danger: #b54747;
+  --color-info: #527a94;
+}
+
+.dark {
+  --color-primary: #d8c4ab;
+  --color-primary-dark: #c5ad90;
+  --color-secondary: #b7ada1;
+  --color-accent: #d6ab73;
+  --color-bg: #191715;
+  --color-surface: #24211e;
+  --color-surface-alt: #302b26;
+  --color-text: #f5f0e9;
+  --color-text-muted: #b7ada1;
+  --color-border: #403a33;
+  --color-success: #5ea37f;
+  --color-warning: #dba144;
+  --color-danger: #d96b6b;
+  --color-info: #78a3c0;
+}
+
+@layer base {
+  html {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Manrope', 'Inter', system-ui, sans-serif;
+  }
+
+  *:focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.legendary-gradient-text {
+  background: linear-gradient(
+    90deg,
+    #0066e6 0%,
+    #22c8f4 28%,
+    #65d6b1 55%,
+    #91d66a 78%,
+    #c9ee48 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  font-weight: 700;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(130, 117, 102, 0.3);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(130, 117, 102, 0.5);
+}
+
+/* Print layout */
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #1f1b18 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  .print-surface {
+    box-shadow: none !important;
+    border: none !important;
+    background: #ffffff !important;
+    color: #1f1b18 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+  @page {
+    size: A4;
+    margin: 12mm;
+  }
+}

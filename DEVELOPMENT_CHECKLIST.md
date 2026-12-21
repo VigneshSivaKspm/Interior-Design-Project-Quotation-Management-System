@@ -1,0 +1,29 @@
+# LEO Interior Studio — Development & QA Checklist
+
+- [x] Vite + React + TypeScript + Tailwind CSS scaffolded
+- [x] Official Legendary One logo downloaded locally (`public/images/legendary-one-logo.png`) & branding configured
+- [x] Warm Architectural Minimalism Light & Dark themes configured
+- [x] Dexie.js IndexedDB (`leo-interior-studio`) schema + migrations + JSON backup/restore
+- [x] Realistic interconnected Tamil Nadu interior design demo dataset seeded deterministically
+- [x] Centralized paise-safe calculation engine (measurements, markup/margin, quotations, cutting lists, progress, contractor bills, profitability, warranties)
+- [x] Application shell: collapsible sidebar, mobile drawer, header, branch & global project selector, quick-create menu, Ctrl/Cmd+K global search, role switcher, theme toggle, developer credit
+- [x] Studio Dashboard with live KPIs, Recharts charts, active project cover cards, consultations, approvals
+- [x] Role-specific Workspace page
+- [x] Enquiries (create + duplicate check + convert to client), Lead Pipeline, Clients (create + financial summary)
+- [x] Projects (cards, table & pipeline views + create) & Project Detail tabs
+- [x] Interactive Mood Board Builder (Konva.js draggable canvas, swatch presets, color/size/text inspector, undo/redo, grid, save to IndexedDB, export PNG)
+- [x] Material Library (grid swatch view & table toggle), Finishes, Samples, Material Selections, Colour Palettes, 3D Render Gallery, Furniture Catalogue & Specs, Drawings
+- [x] Modular Kitchen Estimator, Wardrobe Estimator (Hinged vs Sliding), Measurement Area & Unit Calculator
+- [x] Rate Library (Markup % vs Margin %), Service Catalogue, Interior Packages, BOQ
+- [x] Quotations Register, Live Quotation Builder (optional exclusion, internal cost/margin panel, accept & freeze snapshot), Client Preview (4 templates, internal costs hidden), PDF export
+- [x] Procurement, Suppliers, Requisitions, POs, GRNs, Stock Ledger
+- [x] Production Work Orders, Cutting Lists (with live sheet estimate), Dispatches
+- [x] Site Execution, Installations, DPRs, Contractors, Contractor Bills, Site Issues, Snag Lists
+- [x] Finance: Expenses, Invoices, Payments, Supplier Bills (3-way match status), Profitability
+- [x] Team: Employees, Timesheets
+- [x] Handover, Warranties, Service Requests, Client Feedback, Documents, Notifications, Activity Logs
+- [x] Reports Center (11 dynamic datasets + chart + CSV/Excel/PDF exports)
+- [x] Settings (Business Profile, Appearance, Density, Role Switcher, JSON Backup/Restore, Reset Demo Data)
+- [x] `.gitignore`, `vercel.json`, `README.md`
+- [x] Unit tests (`src/tests/calculations.test.ts`)
+- [x] Final verification: `npm run typecheck`, `npm run lint`, `npm run test`, `npm run build`
